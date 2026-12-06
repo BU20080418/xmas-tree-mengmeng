@@ -14,7 +14,7 @@
 
 // 顺序就是优先级：mp3 兼容性最好，wav 最大，放最后。
 const CANDIDATES = [
-    'assets/audio/music.mp3?v=20261206d',   // 换音乐后要递增，绕开 GitHub Pages 的 10 分钟缓存
+    'assets/audio/music.mp3?v=20261206e',   // 换音乐后要递增，绕开 GitHub Pages 的 10 分钟缓存
     'assets/audio/music.m4a',
     'assets/audio/music.ogg',
     'assets/audio/music.wav',
