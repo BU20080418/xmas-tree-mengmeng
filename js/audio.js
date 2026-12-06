@@ -1,5 +1,5 @@
 /**
- * 背景音乐：《Merry Christmas Mr. Lawrence》
+ * 背景音乐：《IF YOU》
  *
  * 三个硬性要求（用户提的，别改）：
  *   1. 暂停之后再播，必须从暂停的位置继续，不能从头放 —— 所以全程只建一个
@@ -14,7 +14,7 @@
 
 // 顺序就是优先级：mp3 兼容性最好，wav 最大，放最后。
 const CANDIDATES = [
-    'assets/audio/music.mp3',
+    'assets/audio/music.mp3?v=20261206d',   // 换音乐后要递增，绕开 GitHub Pages 的 10 分钟缓存
     'assets/audio/music.m4a',
     'assets/audio/music.ogg',
     'assets/audio/music.wav',
