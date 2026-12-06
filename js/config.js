@@ -4,6 +4,9 @@
  */
 
 export const CONFIG = {
+    /** 换图后递增，强制浏览器重新拉取（GitHub Pages 只给 10 分钟缓存） */
+    assetVersion: '20261206c',
+
     colors: {
         bg: 0x050d1a,            // 深邃午夜蓝
         fog: 0x050d1a,
